@@ -3,4 +3,6 @@ Capacitated Vehicle Routing Problem with Time Windows (CVRPTW) Optimization Mode
 
 Repo for CVRPTW optimization models.
 
-- Single depot general model
+- Single depot model
+    - General formulation
+    - Column generation solution
