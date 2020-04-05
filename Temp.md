@@ -3,12 +3,6 @@ Capacitated Vehicle Routing Problem with Time Windows (CVRPTW) Optimization Mode
 
 Repo for CVRPTW optimization models.
 
-Installation
-------------
-
-```
-pip install cimren-cvrptw-optimization
-```
 
 Tips
 ------------
