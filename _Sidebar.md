@@ -1,3 +1,2 @@
-[[Prerequisites]]
-
-[[Package Installation]]
+- [[Prerequisites]]
+- [[Package Installation]]
