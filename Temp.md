@@ -4,14 +4,6 @@ Capacitated Vehicle Routing Problem with Time Windows (CVRPTW) Optimization Mode
 Repo for CVRPTW optimization models.
 
 
-Tips
-------------
-Convert pandas data frame to dictionary. 
-
-```
-df.set_index("ID", drop=True, inplace=True)
-dictionary = df.to_dict(orient="index")
-```
 
 Models
 ------
