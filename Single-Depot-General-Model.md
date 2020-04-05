@@ -65,14 +65,18 @@ data.vehicles0
 How to use
 ----------
 
-To be able run the PuLp model:
+To run the PuLp model:
 
 ```
 from cvrptw_optimization.data import data
 from cvrptw_optimization import single_depot_general_model_pulp as sm
-solution_objective, solution_paths = sm.run_single_depot_general_model(depots, 
-                                                                       customers, 
-                                                                       transportation_matrix, 
-                                                                       vehicles,
-                                                                           
+solution_objective, solution_paths = sm.run_single_depot_general_model(data.depots0, 
+                                                                       data.customers0, 
+                                                                       data.transportation_matrix0, 
+                                                                       data.vehicles0,
+                                                                       bigm=100000000,
+                                                                       mip_gap=0.001,
+                                                                       solver_time_limit_minutes=10,
+                                                                       enable_solution_messaging=1,
+                                                                       solver_type='PULP_CBC_CMD')
 ```
