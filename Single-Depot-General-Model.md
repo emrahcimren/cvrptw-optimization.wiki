@@ -52,7 +52,7 @@ Data frame for vehicles.
 
 Sample Data
 ----
-Package has a sample data set
+Package has a sample data sets.
 
 ```
 from cvrptw_optimization.data import data
@@ -65,16 +65,14 @@ data.vehicles0
 How to use
 ----------
 
-To be able run PuLp model:
+To be able run the PuLp model:
 
 ```
 from cvrptw_optimization.data import data
-from cvrptw_optimization import desrochers_et_all_1988 as d
-d.run_desrochers_et_all_1988(data.depot,
-                             data.locations,
-                             data.transportation_matrix,
-                             data.vehicles,
-                             solver_time_limit_mins=1,
-                             mip_gap = 0,
-                             solver='or tools')
+from cvrptw_optimization import single_depot_general_model_pulp as sm
+solution_objective, solution_paths = sm.run_single_depot_general_model(depots, 
+                                                                       customers, 
+                                                                       transportation_matrix, 
+                                                                       vehicles,
+                                                                           
 ```
