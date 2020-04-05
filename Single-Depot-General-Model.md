@@ -1,5 +1,6 @@
 Formulation
 -----------
+Add model formulation here.
 
 Inputs
 ------
